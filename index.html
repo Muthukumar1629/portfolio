@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muthu Kumar | Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#111111;
+      --card:#f8f9fa;
+      --primary:#0d6efd;
+    }
+    body.dark{
+      --bg:#0f172a;
+      --text:#e5e7eb;
+      --card:#020617;
+      --primary:#38bdf8;
+    }
+    body{
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+      background:var(--bg);
+      color:var(--text);
+    }
+    .navbar{box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+    section{padding:90px 0}
+    #home{
+      min-height:100vh;
+      display:flex;align-items:center;
+      background:linear-gradient(135deg,#0d6efd,#6610f2);
+      color:#fff;
+    }
+    .profile-img{
+      width:180px;height:180px;object-fit:cover;border-radius:50%;
+      border:6px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,0.3)
+    }
+
+    #skills{background:#0d1b2a;color:white}
+
+/* ===== SKILLS ===== */
+.progress{background:#222;height:10px;box-shadow:0 0 10px #00d9ff}
+.progress-bar{background:#00d9ff;box-shadow:0 0 15px #00d9ff;transition:1s}
+.skill-box input{width:80px;border-radius:5px;border:none;padding:4px}
+.skill-box button{border:none;border-radius:6px;background:#00d9ff;padding:4px 10px;font-weight:bold}
+
+.circle{
+width:120px;height:120px;border-radius:50%;
+background:conic-gradient(#00d9ff 0deg,#222 0deg);
+display:flex;align-items:center;justify-content:center;
+font-size:20px;font-weight:bold;
+box-shadow:0 0 20px #00d9ff;
+margin:auto;
+}
+
+#certificates {
+  background: #f8f9fa;
+}
+
+.certificate-box {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: center;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.12);
+  margin-bottom: 30px;
+}
+
+.certificate-box img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.certificate-content h4 {
+  color: #0d6efd;
+  margin-bottom: 8px;
+}
+
+.certificate-content p {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .certificate-box {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .certificate-box img {
+    margin: auto;
+  }
+}
+
+   
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Muthu</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certificates">certificates</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <button class="btn btn-outline-light btn-sm" id="themeBtn"><i class="bi bi-moon"></i></button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Home -->
+<section id="home">
+  <div class="container text-center">
+    <img src="img.jpg" class="profile-img mb-4" alt="Profile">
+    <h1 class="display-5 fw-bold">Hi, I'm <span class="text-warning">Muthu Kumar</span></h1>
+    <p class="lead">Web Developer | Frontend Developer | Student</p>
+    <a href="#projects" class="btn btn-warning btn-lg mt-3">View My Work</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <h2 class="fw-bold">About Me</h2>
+      <p class="text-muted">Who I am</p>
+    </div>
+    <div class="row justify-content-center fade-up">
+      <div class="col-md-9 text-center">
+        <p>I am a passionate web developer learning HTML, CSS, Bootstrap, JavaScript and Python. I love building websites and improving my skills every day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills with Progress Bars -->
+<section id="skills">
+<div class="container">
+<h2 class="text-center mb-5">My Skills</h2>
+
+<div class="row">
+
+<!-- LINE -->
+<div class="col-md-6">
+<h4>Technical Skills</h4>
+
+<div class="skill-box mb-3">HTML
+<div class="progress"><div class="progress-bar" id="htmlBar">0%</div></div>
+<input id="htmlInput"> <button onclick="setLinear('html')">Set</button>
+</div>
+
+<div class="skill-box mb-3">CSS
+<div class="progress"><div class="progress-bar" id="cssBar">0%</div></div>
+<input id="cssInput"> <button onclick="setLinear('css')">Set</button>
+</div>
+
+<div class="skill-box mb-3">JavaScript
+<div class="progress"><div class="progress-bar" id="jsBar">0%</div></div>
+<input id="jsInput"> <button onclick="setLinear('js')">Set</button>
+</div>
+
+<div class="skill-box mb-3">Python
+<div class="progress"><div class="progress-bar" id="pyBar">0%</div></div>
+<input id="pyInput"> <button onclick="setLinear('py')">Set</button>
+</div>
+
+<div class="skill-box mb-3">React
+<div class="progress"><div class="progress-bar" id="reactBar">0%</div></div>
+<input id="reactInput"> <button onclick="setLinear('react')">Set</button>
+</div>
+
+</div>
+
+<!-- CIRCLE -->
+<div class="col-md-6 text-center">
+<h4>Professional Skills</h4>
+
+<div class="row g-4">
+
+<div class="col-4">
+<div class="circle" id="c_html"><span>0%</span></div>
+<p>HTML</p>
+<input id="c_htmlInput"><br><button onclick="setCircle('html')">Set</button>
+</div>
+
+<div class="col-4">
+<div class="circle" id="c_css"><span>0%</span></div>
+<p>CSS</p>
+<input id="c_cssInput"><br><button onclick="setCircle('css')">Set</button>
+</div>
+
+<div class="col-4">
+<div class="circle" id="c_js"><span>0%</span></div>
+<p>JS</p>
+<input id="c_jsInput"><br><button onclick="setCircle('js')">Set</button>
+</div>
+
+<div class="col-4">
+<div class="circle" id="c_py"><span>0%</span></div>
+<p>Python</p>
+<input id="c_pyInput"><br><button onclick="setCircle('py')">Set</button>
+</div>
+
+<div class="col-4">
+<div class="circle" id="c_react"><span>0%</span></div>
+<p>React</p>
+<input id="c_reactInput"><br><button onclick="setCircle('react')">Set</button>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- Projects -->
+<section id="projects">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <h2 class="fw-bold">Projects</h2>
+      <p class="text-muted">My recent work</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 fade-up">
+        <div class="project-card">
+          <h5>Train Booking Website</h5>
+          <p>HTML, CSS, Bootstrap project for booking tickets.</p>
+          <a href="#" class="btn btn-primary btn-sm">View</a>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="project-card">
+          <h5>Tamil Typing Keyboard</h5>
+          <p>JavaScript based phonetic keyboard project.</p>
+          <a href="#" class="btn btn-primary btn-sm">View</a>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="project-card">
+          <h5>Portfolio Website</h5>
+          <p>Personal responsive portfolio website.</p>
+          <a href="#" class="btn btn-primary btn-sm">View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="container">
+    <h2 class="text-center mb-5">Certificates</h2>
+
+    <!-- Certificate 1 -->
+    <div class="certificate-box">
+      <div class="text-center">
+        <img src="Muthukumar sc.jpg" alt="Python Full Stack Certificate">
+      </div>
+      <div class="certificate-content">
+        <h4>Python Full Stack Certificate</h4>
+        <p><strong>Issued By:</strong> Login360</p>
+        <p><strong>Date:</strong> Jan 2026</p>
+        <p>
+          Completed Python Full Stack training covering HTML, CSS,
+          JavaScript, Python, Django, databases, and Git & GitHub.
+          Successfully cleared all mock interviews.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-light">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <h2 class="fw-bold">Contact</h2>
+      <p class="text-muted">Send me a message</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-md-8 fade-up">
+        <form id="contactForm">
+          <input class="form-control mb-3" placeholder="Your Name" required>
+          <input class="form-control mb-3" placeholder="Your Email" required>
+          <textarea class="form-control mb-3" rows="5" placeholder="Your Message" required></textarea>
+          <div class="text-center">
+            <button class="btn btn-primary btn-lg">Send</button>
+          </div>
+        </form>
+        <p id="formMsg" class="text-center mt-3"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4 text-center">
+  <p class="mb-0 py-5"  style="background-color: black;color: #fff;height: 100px;">© 2026 Muthu Kumar. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Contact form demo
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const msg=document.getElementById('formMsg');
+    msg.textContent="Thank you! Message sent (demo).";
+    msg.className="text-success text-center";
+    this.reset();
+  });
+
+  // Dark mode
+  const btn=document.getElementById('themeBtn');
+  btn.onclick=()=>{
+    document.body.classList.toggle('dark');
+    btn.innerHTML=document.body.classList.contains('dark')?'<i class="bi bi-sun"></i>':'<i class="bi bi-moon"></i>';
+  }
+
+  // Scroll animations
+  const items=document.querySelectorAll('.fade-up');
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show');});
+  },{threshold:0.2});
+  items.forEach(i=>obs.observe(i));
+
+function setLinear(skill){
+let v=parseInt(document.getElementById(skill+"Input").value);
+if(isNaN(v)) return alert("Enter number");
+if(v<0)v=0;if(v>100)v=100;
+let bar=document.getElementById(skill+"Bar");
+bar.style.width=v+"%";
+bar.innerText=v+"%";
+}
+
+function setCircle(skill){
+let v=parseInt(document.getElementById("c_"+skill+"Input").value);
+if(isNaN(v)) return alert("Enter number");
+if(v<0)v=0;if(v>100)v=100;
+let deg=v*3.6;
+let c=document.getElementById("c_"+skill);
+c.style.background=`conic-gradient(#00d9ff ${deg}deg,#222 ${deg}deg)`;
+c.querySelector("span").innerText=v+"%";
+}
+</script>
+
+</body>
+</html>
